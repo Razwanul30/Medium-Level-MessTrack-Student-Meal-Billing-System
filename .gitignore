@@ -1,0 +1,34 @@
+# Compiled binary files
+*.exe
+*.out
+*.o
+*.obj
+
+# Backup files
+*.bak
+*.tmp
+
+# Logs
+*.log
+
+# System files
+Thumbs.db
+.DS_Store
+
+# Build folders
+/build/
+bin/
+debug/
+release/
+
+# VSCode settings
+.vscode/
+
+# CLion / JetBrains
+.idea/
+
+# Generated data file
+data/students.bin
+
+# Ignore any other data files inside data/
+data/*.bin
